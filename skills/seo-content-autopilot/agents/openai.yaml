@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: SEO Content Autopilot
+  short_description: Audit an article against SERP competitors and output rewrite actions.
+  default_prompt: Analyze my article for SEO gaps against top ranking competitors and produce a stronger rewrite plan.
